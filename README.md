@@ -1,11 +1,11 @@
-<img width="300" height="102" alt="banner" src="https://github.com/user-attachments/assets/71c1ee33-141a-418a-a791-4d8f0226ce66" />
-<img width="300" height="103" alt="btn-github" src="https://github.com/user-attachments/assets/cd830713-6c30-44a5-bb4b-25f31c3091f5" />[README.md](https://github.com/user-attachments/files/36248770/README.md)
-<img width="300" height="22" alt="title-signal" src="https://github.com/user-attachments/assets/def447a3-0c56-4d50-9bbc-98ecf68a95ab" />
-<img width="300" height="22" alt="title-radar" src="https://github.com/user-attachments/assets/8b971a1f-e045-425b-b78d-9e49a49590f0" />
-<img width="300" height="22" alt="title-hunt" src="https://github.com/user-attachments/assets/2ff846ea-751e-46a2-bb1e-f939eea9a159" />
-<img width="300" height="22" alt="title-friend" src="https://github.com/user-attachments/assets/7c46de8e-f4cd-4186-ae3a-ec214b5033d1" />
-<img width="300" height="35" alt="status" src="https://github.com/user-attachments/assets/f9d9c64f-3a3e-4661-a5c7-714964ac071f" />
-<img width="300" height="135" alt="radar" src="https://github.com/user-attachments/assets/14cbbc12-693e-4b8c-b6dc-5c44e4a90fa7" />
-<img width="300" height="63" alt="footer" src="https://github.com/user-attachments/assets/8c686f9c-d9f1-4697-90a9-a5a03fe42173" />
-<img width="300" height="91" alt="btn-telegram" src="https://github.com/user-attachments/assets/9e762e20-c787-4f7d-96e3-47dab3b46d52" />
-<img width="300" height="85" alt="btn-instagram" src="https://github.com/user-attachments/assets/4c041dee-ea7a-48b5-b353-1a93e4248fec" />
+[README.md](https://github.com/user-attachments/files/36248777/README.md)
+<img width="300" height="102" alt="banner" src="https://github.com/user-attachments/assets/58aea4aa-d424-4503-a5e3-04abcb3d5175" /><img width="300" height="22" alt="title-signal" src="https://github.com/user-attachments/assets/57d31950-7499-4ca3-9192-4af88044bac1" />
+<img width="300" height="22" alt="title-radar" src="https://github.com/user-attachments/assets/f5256274-17b3-4cfe-9fc6-5abccb7ff234" />
+<img width="300" height="22" alt="title-hunt" src="https://github.com/user-attachments/assets/513c493f-7108-43b1-af41-6e8db3a9a5a1" />
+<img width="300" height="22" alt="title-friend" src="https://github.com/user-attachments/assets/565cebb9-0d5e-4eb5-86e6-b38b4e31beac" />
+<img width="300" height="35" alt="status" src="https://github.com/user-attachments/assets/337c2b1a-52f8-44b3-a1cb-88b1961a6fce" />
+<img width="300" height="135" alt="radar" src="https://github.com/user-attachments/assets/277de27d-ba2a-4347-b7ea-fce0f6707ad0" />
+<img width="300" height="63" alt="footer" src="https://github.com/user-attachments/assets/44ffa4a5-72a1-4816-8b73-9802df634669" />
+<img width="300" height="91" alt="btn-telegram" src="https://github.com/user-attachments/assets/01ec4598-eb01-469f-acd3-0332f05d0795" />
+<img width="300" height="85" alt="btn-instagram" src="https://github.com/user-attachments/assets/0fc071fa-a4e8-47b6-b6c3-e0a8a8b9ca23" />
+<img width="300" height="103" alt="btn-github" src="https://github.com/user-attachments/assets/1682fa9e-6608-42f7-9452-ae0d38db918e" />
