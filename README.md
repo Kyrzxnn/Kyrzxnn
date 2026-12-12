@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36248711/README.md)
+[README.md](https://github.com/user-attachments/files/36248726/README.md)
 <div align="center">
 
 <a href="https://github.com/Kyrzxnn"><img src="./assets/banner.svg" width="100%" alt="Kyrzxnn — GitHub explorer and bug hunter. Not a developer: reads, tests and reports bugs in other people's projects. A friend of @Daronely" /></a>
@@ -106,17 +106,17 @@ END OF BUG LOG -->
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Kyrzxnn&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=E6EDF3&icon_color=F59E0B&border_color=30363D" width="49%" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=Kyrzxnn&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=F59E0B&fire=F59E0B&currStreakNum=E6EDF3&sideNums=8B949E&currStreakLabel=F59E0B&sideLabels=8B949E&dates=8B949E" width="49%" alt="Streak stats" />
-</p><img width="300" height="102" alt="banner" src="https://github.com/user-attachments/assets/e71fca96-b53c-4956-8ffd-8c6e0f9c6f02" />
-<img width="300" height="103" alt="btn-github" src="https://github.com/user-attachments/assets/5e20a1ab-1d03-4edc-8c1e-a0d3c94f3e97" /><img width="300" height="22" alt="title-signal" src="https://github.com/user-attachments/assets/8ca57f89-71e8-4d02-9858-4efb338586ea" />
-<img width="300" height="22" alt="title-radar" src="https://github.com/user-attachments/assets/20c5ede6-b0a3-4d93-bf6b-2f38aa82cb5a" />
-<img width="300" height="22" alt="title-hunt" src="https://github.com/user-attachments/assets/eaa4a5c0-6069-4c3a-9676-139283a37190" />
-<img width="300" height="22" alt="title-friend" src="https://github.com/user-attachments/assets/48a7ef28-f62d-439d-ad99-dd6ede26d070" />
-<img width="300" height="35" alt="status" src="https://github.com/user-attachments/assets/af35d4e9-080f-4070-acb4-7f89fc6f3fff" />
-<img width="300" height="135" alt="radar" src="https://github.com/user-attachments/assets/abecc59e-cc32-49a3-b158-677930e9fb14" />
-<img width="300" height="63" alt="footer" src="https://github.com/user-attachments/assets/2b020780-30be-458c-a3ee-aa596832ba74" />
-<img width="300" height="91" alt="btn-telegram" src="https://github.com/user-attachments/assets/f456d43e-fb02-42ff-ac30-dcfc9b8e5c7e" />
-<img width="300" height="85" alt="btn-instagram" src="https://github.com/user-attachments/assets/433727a3-884a-4fd1-9c2e-400e95e18a68" />
+</p><img width="300" height="103" alt="btn-github" src="https://github.com/user-attachments/assets/3d31bbfa-f95d-4bbd-a625-d3c7ada2bae3" />![Uploading title-signal.svg…]()
+<img width="300" height="22" alt="title-radar" src="https://github.com/user-attachments/assets/937171db-5f1a-4667-bb80-808356c7f7b5" />
+<img width="300" height="22" alt="title-hunt" src="https://github.com/user-attachments/assets/f5b22d0b-0bde-45a7-a76f-c08b5bf6c32c" />
+<img width="300" height="22" alt="title-friend" src="https://github.com/user-attachments/assets/5a4e7e19-0fc0-4281-94cd-2a67b4edf163" />
+<img width="300" height="35" alt="status" src="https://github.com/user-attachments/assets/788c9aee-0ce3-477c-8404-458a8ef4e272" />
+<img width="300" height="135" alt="radar" src="https://github.com/user-attachments/assets/a2d2f585-be97-44e7-af34-12d0f5cce812" />
+<img width="300" height="63" alt="footer" src="https://github.com/user-attachments/assets/a33aac6b-e082-4521-a5f4-f632f282c443" />
+<img width="300" height="91" alt="btn-telegram" src="https://github.com/user-attachments/assets/f9282602-d736-45ac-96f2-eda2d330eec0" />
+<img width="300" height="85" alt="btn-instagram" src="https://github.com/user-attachments/assets/a34a60c2-7a9e-49e8-9105-e42a50e19913" />
 
+<img width="300" height="102" alt="banner" src="https://github.com/user-attachments/assets/b60e002b-0526-4084-8791-a4337b1f4922" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Kyrzxnn&label=PROFILE+VIEWS&color=F59E0B&style=for-the-badge" alt="Profile views" />
