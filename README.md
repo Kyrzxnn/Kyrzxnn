@@ -1,4 +1,4 @@
-[Uploading README.md…]()
+[README.md](https://github.com/user-attachments/files/36248711/README.md)
 <div align="center">
 
 <a href="https://github.com/Kyrzxnn"><img src="./assets/banner.svg" width="100%" alt="Kyrzxnn — GitHub explorer and bug hunter. Not a developer: reads, tests and reports bugs in other people's projects. A friend of @Daronely" /></a>
@@ -106,7 +106,17 @@ END OF BUG LOG -->
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Kyrzxnn&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F59E0B&text_color=E6EDF3&icon_color=F59E0B&border_color=30363D" width="49%" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=Kyrzxnn&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=F59E0B&fire=F59E0B&currStreakNum=E6EDF3&sideNums=8B949E&currStreakLabel=F59E0B&sideLabels=8B949E&dates=8B949E" width="49%" alt="Streak stats" />
-</p>
+</p><img width="300" height="102" alt="banner" src="https://github.com/user-attachments/assets/e71fca96-b53c-4956-8ffd-8c6e0f9c6f02" />
+<img width="300" height="103" alt="btn-github" src="https://github.com/user-attachments/assets/5e20a1ab-1d03-4edc-8c1e-a0d3c94f3e97" /><img width="300" height="22" alt="title-signal" src="https://github.com/user-attachments/assets/8ca57f89-71e8-4d02-9858-4efb338586ea" />
+<img width="300" height="22" alt="title-radar" src="https://github.com/user-attachments/assets/20c5ede6-b0a3-4d93-bf6b-2f38aa82cb5a" />
+<img width="300" height="22" alt="title-hunt" src="https://github.com/user-attachments/assets/eaa4a5c0-6069-4c3a-9676-139283a37190" />
+<img width="300" height="22" alt="title-friend" src="https://github.com/user-attachments/assets/48a7ef28-f62d-439d-ad99-dd6ede26d070" />
+<img width="300" height="35" alt="status" src="https://github.com/user-attachments/assets/af35d4e9-080f-4070-acb4-7f89fc6f3fff" />
+<img width="300" height="135" alt="radar" src="https://github.com/user-attachments/assets/abecc59e-cc32-49a3-b158-677930e9fb14" />
+<img width="300" height="63" alt="footer" src="https://github.com/user-attachments/assets/2b020780-30be-458c-a3ee-aa596832ba74" />
+<img width="300" height="91" alt="btn-telegram" src="https://github.com/user-attachments/assets/f456d43e-fb02-42ff-ac30-dcfc9b8e5c7e" />
+<img width="300" height="85" alt="btn-instagram" src="https://github.com/user-attachments/assets/433727a3-884a-4fd1-9c2e-400e95e18a68" />
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Kyrzxnn&label=PROFILE+VIEWS&color=F59E0B&style=for-the-badge" alt="Profile views" />
