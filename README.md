@@ -1,63 +1,68 @@
-<div align="center">
+&#x20;\<!--
+&#x20; Kyrzxn - GitHub Profile README
+&#x20; OLED / Midnight aesthetic
+\-->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0d1117&height=180&section=header&text=Kyrzxn&fontSize=52&fontColor=14B8A6&animation=fadeIn&fontAlignY=35&desc=explorer%20•%20tester%20•%20bug%20finder&descAlignY=55&descSize=16&descColor=8B949E" width="100%"/>
+\<div align="center">
 
-<br/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:101010,100:1b1b1b&height=180&section=header&text=Kyrzxn&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Just%20exploring%20the%20digital%20world.&descSize=15&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:101010,100:1b1b1b\&height=180\&section=header\&text=Kyrzxn\&fontSize=65\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Just%20exploring%20the%20digital%20world.\&descSize=15\&descAlignY=60)" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=14B8A6&background=00000000&center=true&vCenter=true&width=700&lines=exploring+GitHub+every+damn+day;finding+bugs+%26+testing+cool+projects;helping+devs+make+shit+better;open-source+enthusiast+%E2%9C%A8" alt="typing" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=999999&center=true&vCenter=true&width=500&lines=Exploring+GitHub+%F0%9F%94%8D;Finding+bugs+%26+reporting+them+%F0%9F%90%9B;Discovering+interesting+projects;Always+curious.+Always+exploring](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=16\&duration=3000\&pause=1000\&color=999999\&center=true\&vCenter=true\&width=500\&lines=Exploring+GitHub+%F0%9F%94%8D;Finding+bugs+%26+reporting+them+%F0%9F%90%9B;Discovering+interesting+projects;Always+curious.+Always+exploring)." />
 
-<br/><br/>
+\<br>
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcW5qZ3Z0eXo0d2p4eXo0d2p4eXo0d2p4eXo0d2p4eXo0d2p4eXo0d2p4eXo0d2p4eXo0d2p4&ct=g/giphy.gif" width="40" height="40" />
-&nbsp;
-<img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="40" height="40" />
-&nbsp;
-<img src="https://media.giphy.com/media/26tn33aiMo1HsUXzO/giphy.gif" width="40" height="40" />
+\<img src="[https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif](https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif)" width="180" alt="Animated decoration">
 
-<br/><br/>
-
-[![Telegram](https://img.shields.io/badge/Telegram-@kyrzen-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kyrzen)
-[![Instagram](https://img.shields.io/badge/Instagram-@kyrzxnn-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kyrzxnn)
-[![GitHub](https://img.shields.io/badge/GitHub-Kyrzxn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kyrzxn)
-
-</div>
-
-<br/>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### 👋 what’s good
+## 💫 About Me
 
-</div>
+\</div>
 
-> yo, i'm **Kyrzxn**  
-> not a developer, not a coder — just a dude who lives on GitHub.  
-> i dig through projects, smash buttons, break stuff on purpose, find bugs, and help the real builders make their shit better.  
-> technology nerd • open-source enjoyer • professional curious mf
+I'm Kyrzxn. I'm not a developer or programmer — I'm simply someone who enjoys exploring GitHub, discovering interesting projects, and seeing how things work.
 
-<br/>
+I like testing applications, finding bugs, reporting issues, and helping developers make their projects better.
 
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-390c-4a80-b561-0d28506553ee.gif" width="500">
-
-</div>
-
-<br/>
+I believe there's always something interesting to discover.
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### 🔥 what i actually do
+## 🔍 What I'm Into
 
-</div>
+\</div>
 
-```text
-• roaming GitHub like it's my second home
-• testing random apps and tools till they cry
-• hunting bugs and reporting them clean
-• discovering fire projects nobody talks about
-• vibing with open-source communities
+\<table align="center"> \<tr> \<td align="center" width="25%"> \<img src="[https://img.shields.io/badge/-000000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/-000000?style=for-the-badge\&logo=github\&logoColor=white)" />\<br> \*\*GitHub Exploration\*\* \</td> \<td align="center" width="25%"> \<img src="[https://img.shields.io/badge/-000000?style=for-the-badge&logo=bugatti&logoColor=white](https://img.shields.io/badge/-000000?style=for-the-badge\&logo=bugatti\&logoColor=white)" />\<br> \*\*Bug Hunting\*\* \</td> \<td align="center" width="25%"> \<img src="[https://img.shields.io/badge/-000000?style=for-the-badge&logo=testinglibrary&logoColor=white](https://img.shields.io/badge/-000000?style=for-the-badge\&logo=testinglibrary\&logoColor=white)" />\<br> \*\*Testing Projects\*\* \</td> \<td align="center" width="25%"> \<img src="[https://img.shields.io/badge/-000000?style=for-the-badge&logo=opensourceinitiative&logoColor=white](https://img.shields.io/badge/-000000?style=for-the-badge\&logo=opensourceinitiative\&logoColor=white)" />\<br> \*\*Open Source\*\* \</td> \</tr> \</table>
+
+---
+
+\<div align="center">
+
+## 🤝 A Friend Of
+
+\<a href="[https://github.com/daronely](https://github.com/daronely)">   \<img src="[https://img.shields.io/badge/A%20friend%20of-@daronely-111111?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/A%20friend%20of-@daronely-111111?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+## 🌐 Find Me Around
+
+\<a href="[https://t.me/kyrzen](https://t.me/kyrzen)">   \<img src="[https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-000000?style=for-the-badge\&logo=telegram\&logoColor=white)" /> \</a> \<a href="[https://instagram.com/kyrzxnn](https://instagram.com/kyrzxnn)">   \<img src="[https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-000000?style=for-the-badge\&logo=instagram\&logoColor=white)" /> \</a>
+
+\<br>\<br>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=202020&height=2&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=202020\&height=2\&section=footer)" />
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1200&color=777777&center=true&vCenter=true&width=400&lines=Thanks+for+visiting+my+profile.;See+you+around](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=13\&duration=3500\&pause=1200\&color=777777\&center=true\&vCenter=true\&width=400\&lines=Thanks+for+visiting+my+profile.;See+you+around)." />
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:1b1b1b,50:101010,100:000000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1b1b1b,50:101010,100:000000\&height=100\&section=footer)" />
+
+\</div>
